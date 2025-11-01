@@ -8,12 +8,11 @@ import folderPlusIcon from "../assets/figma/folder-plus.svg";
 import imageIcon from "../assets/figma/image.svg";
 
 const NAV_ITEMS = [
-  { id: "home", label: "홈", icon: homeIcon },
-  { id: "sales", label: "매출", icon: databaseIcon },
-  { id: "students", label: "수강생 관리", icon: usersIcon },
-  { id: "courses", label: "강의 관리", icon: folderPlusIcon, active: true },
-  { id: "videos", label: "동영상 관리", icon: imageIcon },
-  { id: "library", label: "자료 관리", icon: folderPlusIcon },
+  { id: "home", label: "Home", icon: homeIcon },
+  { id: "sales", label: "Sales", icon: databaseIcon },
+  { id: "students", label: "Students", icon: usersIcon },
+  { id: "courses", label: "Courses", icon: folderPlusIcon, active: true },
+  { id: "videos", label: "Videos", icon: imageIcon },
 ];
 
 const Sidebar: React.FC = () => {
@@ -25,7 +24,7 @@ const Sidebar: React.FC = () => {
         <span className="text-xs font-semibold uppercase tracking-[0.4em] text-white/80">
           CMS COP
         </span>
-        <h1 className="text-2xl font-semibold text-white">콘텐츠 관리 시스템</h1>
+        <h1 className="text-2xl font-semibold text-white">Content Management System</h1>
       </div>
 
       <nav className="flex flex-1 flex-col gap-3">
@@ -58,9 +57,9 @@ const Sidebar: React.FC = () => {
       </nav>
 
       <div className="mt-auto rounded-2xl bg-white/10 p-4 text-sm text-white/85">
-        <p className="font-medium text-white">빠른 안내</p>
+        <p className="font-medium text-white">Quick Guide</p>
         <p className="mt-2 leading-relaxed text-white/85">
-          좌측 메뉴에서 원하는 관리 항목을 선택해 강의 콘텐츠를 손쉽게 구성해보세요.
+          Easily organize your course content by selecting the desired management item from the left menu.
         </p>
       </div>
     </aside>
