@@ -99,7 +99,6 @@ const Sidebar: React.FC = () => {
 
                 {isActive && (
                   <motion.span
-                    layoutId="sidebar-active-indicator"
                     className="h-10 w-[6px] rounded-full bg-[#08363a]/90"
                   />
                 )}
