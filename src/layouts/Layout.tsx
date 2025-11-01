@@ -91,8 +91,8 @@ const Layout: React.FC = () => {
 
         {/* ✅ Main Content Area */}
         <div className="flex flex-col gap-6 rounded-[32px]">
-          <Header onOpenGuide={() => showToast("가이드 준비 중이에요.")} />
-          <Toolbar />
+          {/* <Header onOpenGuide={() => showToast("가이드 준비 중이에요.")} /> */}
+          {/* <Toolbar /> */}
 
           {/* Render page-specific content */}
           <Outlet context={{ showToast, setModalOpen }} />
