@@ -69,7 +69,7 @@ const Dashboard: React.FC = () => {
 
       <motion.div
         layout
-        className="order-2 overflow-hidden rounded-[28px] bg-white p-6 shadow-xl lg:order-1"
+        className="order-2 overflow-hidden rounded-[28px] lg:order-1"
       >
         <Sidebar />
       </motion.div>
